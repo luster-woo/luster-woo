@@ -14,7 +14,7 @@
 | [AudiSay](https://github.com/luster-woo/AudiSay/blob/main/PORTFOLIO.md) | 2026.10–11 | 6명 | Spring 백엔드 | 브로커 장애 중 메시지 유실 50/50 → 0 | [OutboxRelay](https://github.com/luster-woo/AudiSay/blob/main/backend/src/main/java/com/audisay/global/messaging/outbox/OutboxRelay.java) |
 | [FinFit](https://github.com/luster-woo/FinFit) | 2026.05–06 | 2명 | 팀장, Django 백엔드 전체 | 상품 조회 평균 4.5초 → 80ms | [recommendation_service](https://github.com/luster-woo/FinFit/blob/master/BE/financial_tests/services/recommendation_service.py) |
 | [SSabway](https://github.com/luster-woo/SSabway) | 2026.07–08 | 6명 | 프론트엔드, 관리자 앱 전담 | 관리자 API 9종 · 프로젝트 우수상(팀) | [useViewportAspect](https://github.com/luster-woo/SSabway/blob/main/frontend/src/shared/webrtc/useViewportAspect.ts) |
-| [SOBI](https://github.com/luster-woo/Sobi/blob/develop/PORTFOLIO.md) | 2026.08–10 | 6명 | 프론트엔드 파트장 | 화면 22개 중 14개 · 프로젝트 우수상(팀) | [dashboard](https://github.com/luster-woo/Sobi/blob/develop/frontend/src/features/dashboard/model/dashboard.ts) |
+| [SOBI](https://github.com/luster-woo/SOBI/blob/develop/PORTFOLIO.md) | 2026.08–10 | 6명 | 프론트엔드 파트장 | 화면 22개 중 14개 · 프로젝트 우수상(팀) | [dashboard](https://github.com/luster-woo/SOBI/blob/develop/frontend/src/features/dashboard/model/dashboard.ts) |
 
 숫자는 전부 로컬에서 직접 잰 값이고, 잰 조건은 각 저장소 문서에 적어 두었습니다.
 
@@ -53,7 +53,7 @@
 
 ### SOBI · 소상공인 정책자금 플랫폼
 
-<img src="https://github.com/luster-woo/Sobi/raw/develop/docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-10_dashboard.png" width="480" alt="SOBI 대시보드">
+<img src="https://github.com/luster-woo/SOBI/raw/develop/docs/screenshots/%EC%98%AC%EB%A6%B4%EC%82%AC%EC%A7%84_Sobi/thumb-10_dashboard.png" width="480" alt="SOBI 대시보드">
 
 소상공인에게 맞는 정책자금과 대출을 찾아 주고 신청 서류를 돕는 플랫폼입니다. 프론트엔드 파트장으로 인증, 대시보드, 마이페이지, 프론트 보안을 맡았습니다.
 
@@ -61,7 +61,7 @@
 - **뒤집힌 기반**: 첫날 올린 기반 위에 MR 하나로 파일 96개가 들어와 일정이 이틀 밀렸습니다. 공통 구조 → 공용 UI → 기능 순서로 나누고 MR 전에 화면을 같이 보기로 한 뒤로는 구조 변경 재작업 없이 마감을 지켰습니다
 - **이유 없는 로그아웃**: 화면에 들어가면 가끔 로그아웃됐습니다. 동시 요청마다 토큰 재발급을 불러 폐기된 토큰을 보낸 게 원인이었고, 첫 재발급을 공유하게 바꿔 재발급이 한 번만 나갑니다
 
-[자세히 보기](https://github.com/luster-woo/Sobi/blob/develop/PORTFOLIO.md)
+[자세히 보기](https://github.com/luster-woo/SOBI/blob/develop/PORTFOLIO.md)
 
 ## AI와 일하는 방식
 
